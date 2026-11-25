@@ -14,7 +14,7 @@ Bash の呼び出しをまたぐとシェルの変数は消える。値は出力
 ## 端末アプリを見分ける
 
 ```sh
-if [ -n "$HC_TERMINAL_ID" ]; then echo herdr; elif [ -n "$REX_SESSION" ]; then echo rex; fi
+if [ -n "$HC_TERMINAL_ID" ]; then echo herdr; elif [ -n "$REX_BLOCK" ]; then echo rex; fi
 ```
 
 出た名前のファイル（このフォルダーの `herdr.md` か `rex.md`）だけを読む。手順 4 の起動スクリプト、手順 5、手順 6 はそのファイルに従う。何も出なければ、相手が動いていてメッセージを送るだけで済むとき（手順 2 まで）のほかは、対応する端末アプリの外にいると依頼者に伝えて終える。
