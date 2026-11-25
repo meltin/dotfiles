@@ -12,4 +12,6 @@
     # ホバー時の拡大サイズ
     largesize = 60;
   };
+  # 画面上端へのドラッグで Mission Control に入らない（メニューバーのアイコンへ DnD できるように）
+  system.defaults.CustomUserPreferences."com.apple.dock".enterMissionControlByTopWindowDrag = false;
 }
