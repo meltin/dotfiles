@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795007017351,
+  "lastUpdate": 1795687335179,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9326,6 +9326,65 @@ window.BENCHMARK_DATA = {
             "range": "1.59 ms",
             "unit": "ms",
             "extra": "median: 35.06 ms\nmin: 33.64 ms\nmax: 38.79 ms\nstddev: 1.59 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "4ef4d4d5403b72a923029c8e38ed5b1d34d57a85",
+          "message": "fix(rex): タブ名にプログラムが設定したタイトルを出す\n\n- Rex.app 0.1.0-preview.35 で Prefer generated titles が入り、既定でオンになっている\n- オンだとタブ名が Claude Code の要約ではなく「Claude Code」になる\n- CustomUserPreferences で Workspace.prefersGeneratedTitles を false にする\n\nCo-Authored-By: Claude Opus 5.5 High <noreply@anthropic.com>",
+          "timestamp": "2026-11-26T16:49:16+09:00",
+          "tree_id": "9cc929f9c4d009e815a7d6540daabf9e87998b8f",
+          "url": "https://github.com/meltin/dotfiles/commit/4ef4d4d5403b72a923029c8e38ed5b1d34d57a85"
+        },
+        "date": 1795687333862,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 41.38,
+            "range": "4.04 ms",
+            "unit": "ms",
+            "extra": "median: 41.38 ms\nmin: 38.38 ms\nmax: 54.2 ms\nstddev: 4.04 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 41.88,
+            "range": "4.12 ms",
+            "unit": "ms",
+            "extra": "median: 41.88 ms\nmin: 38.84 ms\nmax: 54.91 ms\nstddev: 4.12 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.09,
+            "range": "0.05 ms",
+            "unit": "ms",
+            "extra": "median: 1.09 ms\nmin: 1.01 ms\nmax: 1.23 ms\nstddev: 0.05 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 7.67,
+            "range": "8.73 ms",
+            "unit": "ms",
+            "extra": "median: 7.67 ms\nmin: 1.17 ms\nmax: 24.91 ms\nstddev: 8.73 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 35.82,
+            "range": "2.23 ms",
+            "unit": "ms",
+            "extra": "median: 35.82 ms\nmin: 33.83 ms\nmax: 41.73 ms\nstddev: 2.23 ms\nruns: 16"
           }
         ]
       }
