@@ -13,6 +13,7 @@ let
     "stablyai/orca"
     "watrix811/tap"
     "fif7y/tap"
+    "floatype/tap"
     {
       name = "yksr-melt/meltype";
       clone_target = "https://github.com/yksr-melt/Meltype.git";
@@ -76,6 +77,7 @@ in
       "watrix811/tap/pieto-timer"
       "fif7y/tap/dimble"
       "yksr-melt/meltype/meltype"
+      "floatype/tap/floatype"
     ];
   };
 
