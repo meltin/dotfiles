@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795687335179,
+  "lastUpdate": 1795695891144,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9385,6 +9385,65 @@ window.BENCHMARK_DATA = {
             "range": "2.23 ms",
             "unit": "ms",
             "extra": "median: 35.82 ms\nmin: 33.83 ms\nmax: 41.73 ms\nstddev: 2.23 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "b0661d8a530c987bad33ada867d15cd100fba736",
+          "message": "feat(homebrew): Floatype を cask で入れる\n\n- cleanup = \"zap\" のため、手で brew install した Floatype が darwin-rebuild のたびに消される\n- floatype/tap を taps に、floatype/tap/floatype を casks に足す\n- taps から trust.json も作られるので、tap も宣言しないと cask が読み込まれない\n\nCo-Authored-By: Claude Opus 5.5 High <noreply@anthropic.com>",
+          "timestamp": "2026-11-26T21:23:57+09:00",
+          "tree_id": "048f31e9210c2443aa813d45a9043e0fc49aaf3b",
+          "url": "https://github.com/meltin/dotfiles/commit/b0661d8a530c987bad33ada867d15cd100fba736"
+        },
+        "date": 1795695890004,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 39.1,
+            "range": "8.51 ms",
+            "unit": "ms",
+            "extra": "median: 39.1 ms\nmin: 37.86 ms\nmax: 74.12 ms\nstddev: 8.51 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 39.55,
+            "range": "8.52 ms",
+            "unit": "ms",
+            "extra": "median: 39.55 ms\nmin: 38.31 ms\nmax: 74.64 ms\nstddev: 8.52 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.05,
+            "range": "0.05 ms",
+            "unit": "ms",
+            "extra": "median: 1.05 ms\nmin: 0.91 ms\nmax: 1.11 ms\nstddev: 0.05 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 2.91,
+            "range": "8.08 ms",
+            "unit": "ms",
+            "extra": "median: 2.91 ms\nmin: 1.13 ms\nmax: 22.37 ms\nstddev: 8.08 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 34,
+            "range": "0.66 ms",
+            "unit": "ms",
+            "extra": "median: 34 ms\nmin: 33.24 ms\nmax: 35.6 ms\nstddev: 0.66 ms\nruns: 16"
           }
         ]
       }
