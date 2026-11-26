@@ -19,4 +19,8 @@
     # 24時間表示にする
     Show24Hour = true;
   };
+
+  # Rex のタブ名に Claude Code の要約タイトルを出す（オンだと「Claude Code」になる）
+  system.defaults.CustomUserPreferences."com.superlogical.rex"."Workspace.prefersGeneratedTitles" =
+    false;
 }
