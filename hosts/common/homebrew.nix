@@ -6,6 +6,7 @@ let
   taps = [
     "ardia-browser/tap"
     "dimentium/autoraise"
+    "floatype/tap"
     "k1low/tap"
     "kayac/tap"
     "meltin/tap"
@@ -54,6 +55,7 @@ in
       "dbeaver-community"
       "docker-desktop"
       "figma"
+      "floatype/tap/floatype"
       "font-udev-gothic"
       "font-udev-gothic-nf"
       "ghostty"
