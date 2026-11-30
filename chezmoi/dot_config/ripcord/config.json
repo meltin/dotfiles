@@ -1,0 +1,127 @@
+{
+  "favorites" : [
+    "command:search-repositories",
+    "command:clipboard-history",
+    "arc:search-history",
+    "cleanshot:open-history",
+    "command:search-bookmarks"
+  ],
+  "hotkey" : "cmd+space",
+  "inputSource" : "com.apple.keylayout.ABC",
+  "items" : {
+    "arc:new-blank-window" : {
+      "alias" : "open"
+    },
+    "arc:new-incognito-window" : {
+      "alias" : "private"
+    },
+    "arc:new-window" : {
+      "alias" : "bz"
+    },
+    "com.1password.1password" : {
+      "alias" : "pass"
+    },
+    "com.apple.finder" : {
+      "hotkey" : "ctrl+ctrl"
+    },
+    "com.apple.systempreferences" : {
+      "alias" : "sys"
+    },
+    "com.cmuxterm.app" : {
+      "hotkey" : "option+option"
+    },
+    "com.microsoft.VSCode" : {
+      "alias" : "code"
+    },
+    "com.openai.codex" : {
+      "alias" : "ai"
+    },
+    "command:add-bookmark" : {
+      "alias" : "add"
+    },
+    "command:caffeinate" : {
+      "alias" : "-cof"
+    },
+    "command:clipboard-history" : {
+      "alias" : "history",
+      "hotkey" : "shift+cmd+`"
+    },
+    "command:decaffeinate" : {
+      "alias" : "-decof"
+    },
+    "command:generate-dummy-text" : {
+      "alias" : "lorem"
+    },
+    "command:http-status-codes" : {
+      "alias" : "http"
+    },
+    "command:pick-color" : {
+      "alias" : "pick"
+    },
+    "command:search-bookmarks" : {
+      "alias" : "book"
+    },
+    "command:search-emoji" : {
+      "hotkey" : "cmd+e"
+    },
+    "command:search-files" : {
+      "alias" : "file"
+    },
+    "command:search-repositories" : {
+      "alias" : "repo"
+    },
+    "jp.watrix.PietoTimer" : {
+      "alias" : "timer"
+    },
+    "system:lock-screen" : {
+      "alias" : "lock"
+    },
+    "system:shut-down" : {
+      "alias" : "off"
+    },
+    "system:toggle-appearance" : {
+      "alias" : "mode"
+    },
+    "window:almost-maximize" : {
+      "alias" : "almost"
+    },
+    "window:left-half" : {
+      "hotkey" : "shift+cmd+["
+    },
+    "window:maximize" : {
+      "hotkey" : "cmd+m"
+    },
+    "window:next-display" : {
+      "hotkey" : "shift+shift"
+    },
+    "window:right-half" : {
+      "hotkey" : "shift+cmd+]"
+    }
+  },
+  "launchAtLogin" : true,
+  "quicklinks" : [
+    {
+      "keyword" : "g",
+      "name" : "Google Search",
+      "url" : "https://www.google.com/search?q={query}"
+    },
+    {
+      "keyword" : "gh",
+      "name" : "GitHub Search",
+      "url" : "https://github.com/search?q={query}"
+    }
+  ],
+  "repositories" : {
+    "depth" : 3,
+    "folders" : [
+      "~/dev",
+      "~/Developer",
+      "~/src",
+      "~/Projects"
+    ],
+    "openWith" : {
+      "cmd" : "/Applications/Visual Studio Code.app"
+    }
+  },
+  "snippets" : []
+}
