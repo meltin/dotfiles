@@ -4,6 +4,7 @@ let
   # unless they are trusted, so this list is also the source of truth for the
   # generated ~/.homebrew/trust.json below.
   taps = [
+    "ardia-browser/tap"
     "dimentium/autoraise"
     "k1low/tap"
     "kayac/tap"
@@ -46,6 +47,7 @@ in
       "adobe-creative-cloud"
       "alt-tab"
       "arc"
+      "ardia-browser/tap/ardia"
       "dimentium/autoraise/autoraiseapp"
       "azookey"
       "codex"
