@@ -13,7 +13,6 @@ let
     "productdevbook/tap"
     "stablyai/orca"
     "watrix811/tap"
-    "fif7y/tap"
     "floatype/tap"
     {
       name = "yksr-melt/meltype";
@@ -77,7 +76,7 @@ in
       "stablyai/orca/orca"
       "t3-code"
       "watrix811/tap/pieto-timer"
-      "fif7y/tap/dimble"
+      "dimble"
       "yksr-melt/meltype/meltype"
       "floatype/tap/floatype"
     ];
