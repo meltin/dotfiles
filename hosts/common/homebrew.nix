@@ -15,6 +15,7 @@ let
     "stablyai/orca"
     "watrix811/tap"
     "floatype/tap"
+    "victorkildahl/tap"
     {
       name = "yksr-melt/meltype";
       clone_target = "https://github.com/yksr-melt/Meltype.git";
@@ -78,6 +79,7 @@ in
       "stablyai/orca/orca"
       "t3-code"
       "watrix811/tap/pieto-timer"
+      "victorkildahl/tap/cra"
       "dimble"
       "yksr-melt/meltype/meltype"
       "floatype/tap/floatype"
