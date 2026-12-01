@@ -1,4 +1,46 @@
 {
+  "backdrop" : "off",
+  "cleanKeyboard" : {
+    "defaultDuration" : "ask",
+    "lockFunctionKeys" : true,
+    "lockMouseClicks" : false
+  },
+  "clipboardHistory" : {
+    "disabledApps" : [
+      "com.apple.Passwords",
+      "com.apple.keychainaccess"
+    ],
+    "keepFor" : "unlimited",
+    "maxEntries" : 300,
+    "preferPlainText" : true,
+    "primaryAction" : "paste",
+    "recognitionMode" : "fast",
+    "showLinkPreviews" : true,
+    "textRecognition" : true,
+    "updateAfterAction" : true
+  },
+  "coffee" : {
+    "preventDisk" : true,
+    "preventDisplay" : true,
+    "preventSleepOnAC" : false,
+    "preventSystem" : true,
+    "startOnLaunch" : false
+  },
+  "colorFormat" : "hex",
+  "cycleHalves" : true,
+  "datePicker" : {
+    "format" : "yyyy/MM/dd(E)",
+    "primaryAction" : "paste",
+    "rangeSeparator" : "〜",
+    "separator" : ", ",
+    "spacesAroundRange" : false
+  },
+  "dummyTextLanguage" : "ja",
+  "emoji" : {
+    "columns" : 8,
+    "disableInlinePicker" : false,
+    "primaryAction" : "paste"
+  },
   "favorites" : [
     "command:search-repositories",
     "command:clipboard-history",
@@ -7,6 +49,7 @@
     "command:search-bookmarks"
   ],
   "hotkey" : "cmd+space",
+  "httpStatusPicture" : "none",
   "inputSource" : "com.apple.keylayout.ABC",
   "items" : {
     "arc:new-blank-window" : {
@@ -99,6 +142,15 @@
     }
   },
   "launchAtLogin" : true,
+  "lidAwakeLowBattery" : 10,
+  "notes" : {
+    "escapeLosesFocus" : false,
+    "moveCheckedTasksToBottom" : false
+  },
+  "quicklinkSettings" : {
+    "passSelectedText" : false,
+    "showDeleteWarning" : true
+  },
   "quicklinks" : [
     {
       "keyword" : "g",
@@ -123,5 +175,34 @@
       "cmd" : "/Applications/Visual Studio Code.app"
     }
   },
-  "snippets" : []
+  "screenGap" : 0,
+  "scriptFolders" : [
+
+  ],
+  "showColorName" : false,
+  "snippetExpansion" : {
+    "disabledApps" : [
+      "com.1password.1password",
+      "com.apple.keychainaccess"
+    ],
+    "enabled" : true,
+    "mode" : "immediately",
+    "showDeleteWarning" : true,
+    "withinWords" : false
+  },
+  "snippets" : [
+
+  ],
+  "systemActions" : {
+    "quitAllExcluded" : [
+
+    ],
+    "quitOthersExcluded" : [
+
+    ],
+    "warnBeforeEmptyingTrash" : true,
+    "warnBeforeQuittingAll" : true,
+    "warnBeforeQuittingOthers" : true
+  },
+  "windowGap" : 0
 }
