@@ -44,7 +44,7 @@
   "favorites" : [
     "command:search-repositories",
     "command:clipboard-history",
-    "arc:search-history",
+    "cra:search-history",
     "cleanshot:open-history",
     "command:search-bookmarks"
   ],
@@ -52,13 +52,13 @@
   "httpStatusPicture" : "none",
   "inputSource" : "com.apple.keylayout.ABC",
   "items" : {
-    "arc:new-blank-window" : {
+    "cra:new-blank-window" : {
       "alias" : "open"
     },
-    "arc:new-incognito-window" : {
+    "cra:new-incognito-window" : {
       "alias" : "private"
     },
-    "arc:new-window" : {
+    "cra:new-window" : {
       "alias" : "bz"
     },
     "com.1password.1password" : {
