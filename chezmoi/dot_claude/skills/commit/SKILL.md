@@ -31,6 +31,7 @@ Based on the above context:
 3. Create and execute the commit:
    - Refer to the **Commit Message Guidelines** section below when writing the message
    - Use `git commit -m` with an appropriate message
+   - End the command with the comment `# via-skill:commit` (after the closing `)"` of a HEREDOC message, on the same line). A hook rejects a `git commit` without it
    - When the Staging Rules yield several commits, stage and commit them one at a time
 
 4. Verify the commit was successful:
