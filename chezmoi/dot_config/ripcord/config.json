@@ -1,10 +1,5 @@
 {
   "backdrop" : "off",
-  "cleanKeyboard" : {
-    "defaultDuration" : "ask",
-    "lockFunctionKeys" : true,
-    "lockMouseClicks" : false
-  },
   "clipboardHistory" : {
     "disabledApps" : [
       "com.apple.Passwords",
@@ -19,48 +14,55 @@
     "textRecognition" : true,
     "updateAfterAction" : true
   },
-  "coffee" : {
-    "preventDisk" : true,
-    "preventDisplay" : true,
-    "preventSleepOnAC" : false,
-    "preventSystem" : true,
-    "startOnLaunch" : false
-  },
-  "colorFormat" : "hex",
   "cycleHalves" : true,
-  "datePicker" : {
-    "format" : "yyyy/MM/dd(E)",
-    "primaryAction" : "paste",
-    "rangeSeparator" : "〜",
-    "separator" : ", ",
-    "spacesAroundRange" : false
-  },
-  "dummyTextLanguage" : "ja",
   "emoji" : {
     "columns" : 8,
     "disableInlinePicker" : false,
     "primaryAction" : "paste"
   },
+  "extensionPreferences" : {
+    "clean-keyboard" : {
+      "duration" : "ask",
+      "lock-function-keys" : "true",
+      "lock-mouse-clicks" : "false"
+    },
+    "coffee" : {
+      "prevent-disk" : "true",
+      "prevent-display" : "true",
+      "prevent-sleep-on-ac" : "false",
+      "prevent-system" : "true",
+      "start-on-launch" : "false"
+    },
+    "color-picker" : {
+      "format" : "hex",
+      "show-name" : "false"
+    },
+    "date-picker" : {
+      "format" : "yyyy/MM/dd(E)",
+      "primary-action" : "paste",
+      "range-separator" : "〜",
+      "separator" : ", ",
+      "spaces-around-range" : "false"
+    },
+    "lid-awake" : {
+      "low-battery" : "10"
+    },
+    "search-repositories" : {
+      "depth" : "6",
+      "folders" : "~/dev, ~/.dotfiles",
+      "open-with" : "/Applications/Visual Studio Code.app"
+    }
+  },
   "favorites" : [
-    "command:search-repositories",
+    "extension:search-repositories/search",
     "command:clipboard-history",
-    "cra:search-history",
-    "cleanshot:open-history",
-    "command:search-bookmarks"
+    "extension:cra/search-history",
+    "extension:cleanshot/open-history",
+    "extension:bookmarks/search"
   ],
   "hotkey" : "cmd+space",
-  "httpStatusPicture" : "none",
   "inputSource" : "com.apple.keylayout.ABC",
   "items" : {
-    "cra:new-blank-window" : {
-      "alias" : "open"
-    },
-    "cra:new-incognito-window" : {
-      "alias" : "private"
-    },
-    "cra:new-window" : {
-      "alias" : "bz"
-    },
     "com.1password.1password" : {
       "alias" : "pass"
     },
@@ -79,30 +81,9 @@
     "com.openai.codex" : {
       "alias" : "ai"
     },
-    "command:add-bookmark" : {
-      "alias" : "add"
-    },
-    "command:caffeinate" : {
-      "alias" : "-cof"
-    },
     "command:clipboard-history" : {
       "alias" : "history",
       "hotkey" : "shift+cmd+`"
-    },
-    "command:decaffeinate" : {
-      "alias" : "-decof"
-    },
-    "command:generate-dummy-text" : {
-      "alias" : "lorem"
-    },
-    "command:http-status-codes" : {
-      "alias" : "http"
-    },
-    "command:pick-color" : {
-      "alias" : "pick"
-    },
-    "command:search-bookmarks" : {
-      "alias" : "book"
     },
     "command:search-emoji" : {
       "hotkey" : "cmd+e"
@@ -110,7 +91,37 @@
     "command:search-files" : {
       "alias" : "file"
     },
-    "command:search-repositories" : {
+    "extension:bookmarks/add" : {
+      "alias" : "add"
+    },
+    "extension:bookmarks/search" : {
+      "alias" : "book"
+    },
+    "extension:coffee/caffeinate" : {
+      "alias" : "-cof"
+    },
+    "extension:coffee/decaffeinate" : {
+      "alias" : "-decof"
+    },
+    "extension:color-picker/pick" : {
+      "alias" : "pick"
+    },
+    "extension:cra/new-blank-window" : {
+      "alias" : "open"
+    },
+    "extension:cra/new-incognito-window" : {
+      "alias" : "private"
+    },
+    "extension:cra/new-window" : {
+      "alias" : "bz"
+    },
+    "extension:dummy-text/generate" : {
+      "alias" : "lorem"
+    },
+    "extension:http-status-codes/search" : {
+      "alias" : "http"
+    },
+    "extension:search-repositories/search" : {
       "alias" : "repo"
     },
     "jp.watrix.PietoTimer" : {
@@ -142,11 +153,11 @@
     }
   },
   "launchAtLogin" : true,
-  "lidAwakeLowBattery" : 10,
   "notes" : {
     "escapeLosesFocus" : false,
     "moveCheckedTasksToBottom" : false
   },
+  "pinnedRows" : "belowFavorites",
   "quicklinkSettings" : {
     "passSelectedText" : false,
     "showDeleteWarning" : true
@@ -163,30 +174,21 @@
       "url" : "https://github.com/search?q={query}"
     }
   ],
-  "repositories" : {
-    "depth" : 3,
-    "folders" : [
-      "~/dev",
-      "~/Developer",
-      "~/src",
-      "~/Projects"
-    ],
-    "openWith" : {
-      "cmd" : "/Applications/Visual Studio Code.app"
-    }
-  },
   "screenGap" : 0,
   "scriptFolders" : [
 
   ],
-  "showColorName" : false,
   "snippetExpansion" : {
+    "completionSound" : false,
     "disabledApps" : [
       "com.1password.1password",
       "com.apple.keychainaccess"
     ],
     "enabled" : true,
+    "injectionDelay" : "none",
     "mode" : "immediately",
+    "overrideSystemSnippets" : true,
+    "responseTime" : "default",
     "showDeleteWarning" : true,
     "withinWords" : false
   },
