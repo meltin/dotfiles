@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796278566468,
+  "lastUpdate": 1796297293021,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9562,6 +9562,65 @@ window.BENCHMARK_DATA = {
             "range": "2.05 ms",
             "unit": "ms",
             "extra": "median: 37.47 ms\nmin: 36.63 ms\nmax: 44.45 ms\nstddev: 2.05 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "98359be0ed42a10862804c6a190ac67f8528026e",
+          "message": "feat(claude): frontend-design を Impeccable に置き換える\n\n- AI っぽいデザインを後から検出して直せる Impeccable を pbakaus/impeccable のマーケットプレイスから入れる\n- 同じ役割のスキルを重ねると指示がぶつかるため frontend-design を外す\n\nCo-Authored-By: Claude Opus 5.5 High <noreply@anthropic.com>",
+          "timestamp": "2026-12-03T17:05:45+09:00",
+          "tree_id": "cdbf2fd13d2497a21ccb9a3fe14867e13b80d3d6",
+          "url": "https://github.com/meltin/dotfiles/commit/98359be0ed42a10862804c6a190ac67f8528026e"
+        },
+        "date": 1796297291771,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 40.56,
+            "range": "11.5 ms",
+            "unit": "ms",
+            "extra": "median: 40.56 ms\nmin: 38.1 ms\nmax: 82.31 ms\nstddev: 11.5 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 41.08,
+            "range": "11.54 ms",
+            "unit": "ms",
+            "extra": "median: 41.08 ms\nmin: 38.55 ms\nmax: 82.93 ms\nstddev: 11.54 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.11,
+            "range": "0.35 ms",
+            "unit": "ms",
+            "extra": "median: 1.11 ms\nmin: 1.06 ms\nmax: 2.45 ms\nstddev: 0.35 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 3.2,
+            "range": "7.35 ms",
+            "unit": "ms",
+            "extra": "median: 3.2 ms\nmin: 1.37 ms\nmax: 20.8 ms\nstddev: 7.35 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 37.34,
+            "range": "7.92 ms",
+            "unit": "ms",
+            "extra": "median: 37.34 ms\nmin: 33.9 ms\nmax: 64.69 ms\nstddev: 7.92 ms\nruns: 16"
           }
         ]
       }
