@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796277733845,
+  "lastUpdate": 1796278566468,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9503,6 +9503,65 @@ window.BENCHMARK_DATA = {
             "range": "0.39 ms",
             "unit": "ms",
             "extra": "median: 40.78 ms\nmin: 40.2 ms\nmax: 41.65 ms\nstddev: 0.39 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "3a497abd7aa12106f569516ecbd333d479d0e0c6",
+          "message": "chore(ripcord): 拡張へ移った設定を extensionPreferences に反映する\n\n- Clean Keyboard、Coffee、Color Picker、Date Picker、Lid Awake、Search Repositories の設定が、組み込み用のキーから `extensionPreferences` へ移った\n- 使わなくなった組み込み用のキー（`colorFormat`、`repositories` など）を消す\n- エイリアス、お気に入り、ピン留めの並び、スニペット展開の設定を今の状態に合わせる\n\nCo-Authored-By: Claude Fable 5.2 Medium <noreply@anthropic.com>",
+          "timestamp": "2026-12-03T15:13:56+09:00",
+          "tree_id": "e08ea1c84ca92c90830cd4c24ed5497bf13e5694",
+          "url": "https://github.com/meltin/dotfiles/commit/3a497abd7aa12106f569516ecbd333d479d0e0c6"
+        },
+        "date": 1796278565352,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 40.33,
+            "range": "6.12 ms",
+            "unit": "ms",
+            "extra": "median: 40.33 ms\nmin: 39.05 ms\nmax: 64.44 ms\nstddev: 6.12 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 40.8,
+            "range": "6.15 ms",
+            "unit": "ms",
+            "extra": "median: 40.8 ms\nmin: 39.56 ms\nmax: 65.01 ms\nstddev: 6.15 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.08,
+            "range": "0.05 ms",
+            "unit": "ms",
+            "extra": "median: 1.08 ms\nmin: 1.03 ms\nmax: 1.24 ms\nstddev: 0.05 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 16.91,
+            "range": "8.22 ms",
+            "unit": "ms",
+            "extra": "median: 16.91 ms\nmin: 1.49 ms\nmax: 27.86 ms\nstddev: 8.22 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 37.47,
+            "range": "2.05 ms",
+            "unit": "ms",
+            "extra": "median: 37.47 ms\nmin: 36.63 ms\nmax: 44.45 ms\nstddev: 2.05 ms\nruns: 16"
           }
         ]
       }
