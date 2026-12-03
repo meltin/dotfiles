@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795695891144,
+  "lastUpdate": 1796277733845,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9444,6 +9444,65 @@ window.BENCHMARK_DATA = {
             "range": "0.66 ms",
             "unit": "ms",
             "extra": "median: 34 ms\nmin: 33.24 ms\nmax: 35.6 ms\nstddev: 0.66 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "7717f6c665c7a49f78500a828010df18dd0d018f",
+          "message": "fix(homebrew): 二重に追加された Floatype の tap と cask を削除する\n\n- 別の Mac で入れた b0661d8 と、こちらの c20ec44 が同じ Floatype をそれぞれ追加していた\n- 末尾に足された b0661d8 側の 2 行を消し、並び順に沿った c20ec44 側を残す\n\nCo-Authored-By: Claude Opus 5.5 High <noreply@anthropic.com>",
+          "timestamp": "2026-12-03T15:01:16+09:00",
+          "tree_id": "f5e939821f08e3e90f449e1cb3064747f64ee373",
+          "url": "https://github.com/meltin/dotfiles/commit/7717f6c665c7a49f78500a828010df18dd0d018f"
+        },
+        "date": 1796277732582,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 43.25,
+            "range": "3.45 ms",
+            "unit": "ms",
+            "extra": "median: 43.25 ms\nmin: 42.42 ms\nmax: 57.35 ms\nstddev: 3.45 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 43.79,
+            "range": "3.44 ms",
+            "unit": "ms",
+            "extra": "median: 43.79 ms\nmin: 42.95 ms\nmax: 57.85 ms\nstddev: 3.44 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.11,
+            "range": "0.05 ms",
+            "unit": "ms",
+            "extra": "median: 1.11 ms\nmin: 0.96 ms\nmax: 1.15 ms\nstddev: 0.05 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 14.71,
+            "range": "6.72 ms",
+            "unit": "ms",
+            "extra": "median: 14.71 ms\nmin: 1.04 ms\nmax: 16.39 ms\nstddev: 6.72 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 40.78,
+            "range": "0.39 ms",
+            "unit": "ms",
+            "extra": "median: 40.78 ms\nmin: 40.2 ms\nmax: 41.65 ms\nstddev: 0.39 ms\nruns: 16"
           }
         ]
       }
