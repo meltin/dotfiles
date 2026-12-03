@@ -14,7 +14,6 @@ let
     "productdevbook/tap"
     "stablyai/orca"
     "watrix811/tap"
-    "floatype/tap"
     "victorkildahl/tap"
     {
       name = "yksr-melt/meltype";
@@ -82,7 +81,6 @@ in
       "victorkildahl/tap/cra"
       "dimble"
       "yksr-melt/meltype/meltype"
-      "floatype/tap/floatype"
     ];
   };
 
