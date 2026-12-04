@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796297293021,
+  "lastUpdate": 1796347467145,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9621,6 +9621,65 @@ window.BENCHMARK_DATA = {
             "range": "7.92 ms",
             "unit": "ms",
             "extra": "median: 37.34 ms\nmin: 33.9 ms\nmax: 64.69 ms\nstddev: 7.92 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "5851e2b4182726320fe7ef2e1da86081519d3329",
+          "message": "chore(nix): flake.lock の home-manager と nix-darwin を更新\n\nCo-Authored-By: Claude Opus 5.5 High <noreply@anthropic.com>",
+          "timestamp": "2026-12-04T10:23:18+09:00",
+          "tree_id": "4c25ec9a6c4f82bb84788e65cb6a8484a046b84a",
+          "url": "https://github.com/meltin/dotfiles/commit/5851e2b4182726320fe7ef2e1da86081519d3329"
+        },
+        "date": 1796347466004,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 39.98,
+            "range": "7.07 ms",
+            "unit": "ms",
+            "extra": "median: 39.98 ms\nmin: 38.42 ms\nmax: 68.78 ms\nstddev: 7.07 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 40.44,
+            "range": "7.09 ms",
+            "unit": "ms",
+            "extra": "median: 40.44 ms\nmin: 38.88 ms\nmax: 69.32 ms\nstddev: 7.09 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.1,
+            "range": "0.2 ms",
+            "unit": "ms",
+            "extra": "median: 1.1 ms\nmin: 1.03 ms\nmax: 1.75 ms\nstddev: 0.2 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 16.37,
+            "range": "5.87 ms",
+            "unit": "ms",
+            "extra": "median: 16.37 ms\nmin: 1.73 ms\nmax: 19.36 ms\nstddev: 5.87 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 36.24,
+            "range": "2.09 ms",
+            "unit": "ms",
+            "extra": "median: 36.24 ms\nmin: 33.9 ms\nmax: 41.53 ms\nstddev: 2.09 ms\nruns: 16"
           }
         ]
       }
