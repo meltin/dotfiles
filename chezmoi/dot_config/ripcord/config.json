@@ -72,14 +72,14 @@
     "com.apple.systempreferences" : {
       "alias" : "sys"
     },
-    "com.cmuxterm.app" : {
-      "hotkey" : "option+option"
-    },
     "com.microsoft.VSCode" : {
       "alias" : "code"
     },
     "com.openai.codex" : {
       "alias" : "ai"
+    },
+    "com.superlogical.rex" : {
+      "hotkey" : "option+option"
     },
     "command:clipboard-history" : {
       "alias" : "history",
@@ -114,6 +114,9 @@
     },
     "extension:cra/new-window" : {
       "alias" : "bz"
+    },
+    "extension:date-picker/pick" : {
+      "alias" : "date"
     },
     "extension:dummy-text/generate" : {
       "alias" : "lorem"
