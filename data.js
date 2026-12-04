@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796347467145,
+  "lastUpdate": 1796348649659,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9680,6 +9680,65 @@ window.BENCHMARK_DATA = {
             "range": "2.09 ms",
             "unit": "ms",
             "extra": "median: 36.24 ms\nmin: 33.9 ms\nmax: 41.53 ms\nstddev: 2.09 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "4d01f2b8fbccdb49b940ff1f3108e1b9867f1aec",
+          "message": "chore(ripcord): option 二度押しを Rex に付け替え、日付ピッカーに別名を付ける\n\n- option+option のホットキーを cmux から Rex へ移す\n- date-picker 拡張に date の別名を追加する\n\nCo-Authored-By: Claude Opus 5.5 High <noreply@anthropic.com>",
+          "timestamp": "2026-12-04T10:43:05+09:00",
+          "tree_id": "fd59927c8c8a04b21e2cfd1914ea3a02e5cdef19",
+          "url": "https://github.com/meltin/dotfiles/commit/4d01f2b8fbccdb49b940ff1f3108e1b9867f1aec"
+        },
+        "date": 1796348648378,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 39.33,
+            "range": "5.73 ms",
+            "unit": "ms",
+            "extra": "median: 39.33 ms\nmin: 37.73 ms\nmax: 62.67 ms\nstddev: 5.73 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 39.81,
+            "range": "5.74 ms",
+            "unit": "ms",
+            "extra": "median: 39.81 ms\nmin: 38.18 ms\nmax: 63.16 ms\nstddev: 5.74 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.13,
+            "range": "0.04 ms",
+            "unit": "ms",
+            "extra": "median: 1.13 ms\nmin: 1.08 ms\nmax: 1.21 ms\nstddev: 0.04 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 15.48,
+            "range": "6.21 ms",
+            "unit": "ms",
+            "extra": "median: 15.48 ms\nmin: 1.29 ms\nmax: 20.07 ms\nstddev: 6.21 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 35.3,
+            "range": "1.62 ms",
+            "unit": "ms",
+            "extra": "median: 35.3 ms\nmin: 33.91 ms\nmax: 38.78 ms\nstddev: 1.62 ms\nruns: 16"
           }
         ]
       }
