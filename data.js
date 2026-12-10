@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796597828295,
+  "lastUpdate": 1796924034627,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9798,6 +9798,65 @@ window.BENCHMARK_DATA = {
             "range": "2.24 ms",
             "unit": "ms",
             "extra": "median: 36.54 ms\nmin: 33.04 ms\nmax: 40.8 ms\nstddev: 2.24 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "393e34a4ad6dbff03bb857a2d0c11d83cb97ebb5",
+          "message": "feat(rex): worktree を選ぶアクションを cmd+shift+w に割り当てる\n\n- 標準の「ウィンドウを閉じる」は使っていないので上書きする\n\nCo-Authored-By: Claude Fable 5.2 Medium <noreply@anthropic.com>",
+          "timestamp": "2026-12-11T02:29:39+09:00",
+          "tree_id": "ab7317d37d456aaa7428d1ddc1d01f431dbd8446",
+          "url": "https://github.com/meltin/dotfiles/commit/393e34a4ad6dbff03bb857a2d0c11d83cb97ebb5"
+        },
+        "date": 1796924033438,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 39.69,
+            "range": "9.56 ms",
+            "unit": "ms",
+            "extra": "median: 39.69 ms\nmin: 37.71 ms\nmax: 79.19 ms\nstddev: 9.56 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 40.15,
+            "range": "9.6 ms",
+            "unit": "ms",
+            "extra": "median: 40.15 ms\nmin: 38.16 ms\nmax: 79.82 ms\nstddev: 9.6 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.03,
+            "range": "0.03 ms",
+            "unit": "ms",
+            "extra": "median: 1.03 ms\nmin: 0.99 ms\nmax: 1.09 ms\nstddev: 0.03 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 11.41,
+            "range": "7.97 ms",
+            "unit": "ms",
+            "extra": "median: 11.41 ms\nmin: 1.87 ms\nmax: 22.04 ms\nstddev: 7.97 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 35.09,
+            "range": "1.04 ms",
+            "unit": "ms",
+            "extra": "median: 35.09 ms\nmin: 34.17 ms\nmax: 38.66 ms\nstddev: 1.04 ms\nruns: 16"
           }
         ]
       }
