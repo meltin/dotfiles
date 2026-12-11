@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796969778531,
+  "lastUpdate": 1796969955913,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9975,6 +9975,65 @@ window.BENCHMARK_DATA = {
             "range": "1.67 ms",
             "unit": "ms",
             "extra": "median: 37.09 ms\nmin: 34.66 ms\nmax: 40.78 ms\nstddev: 1.67 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "3a82443c87e899d461d9206791300d52ec8721b5",
+          "message": "chore(ripcord): 次のディスプレイへの移動を右 Shift 二度押しにする\n\n- Ripcord の設定画面で rshift+rshift に変えたものを取り込み、apply で shift+shift に戻らないようにする\n\nCo-Authored-By: Claude Fable 5.2 Medium <noreply@anthropic.com>",
+          "timestamp": "2026-12-11T15:18:29+09:00",
+          "tree_id": "65ef8eff7f37bb798efe67af6b08687f7b556a24",
+          "url": "https://github.com/meltin/dotfiles/commit/3a82443c87e899d461d9206791300d52ec8721b5"
+        },
+        "date": 1796969954736,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 40.95,
+            "range": "5.66 ms",
+            "unit": "ms",
+            "extra": "median: 40.95 ms\nmin: 37.7 ms\nmax: 61.36 ms\nstddev: 5.66 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 41.43,
+            "range": "6.71 ms",
+            "unit": "ms",
+            "extra": "median: 41.43 ms\nmin: 38.14 ms\nmax: 61.86 ms\nstddev: 6.71 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.04,
+            "range": "0.04 ms",
+            "unit": "ms",
+            "extra": "median: 1.04 ms\nmin: 0.97 ms\nmax: 1.11 ms\nstddev: 0.04 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 8.4,
+            "range": "8.24 ms",
+            "unit": "ms",
+            "extra": "median: 8.4 ms\nmin: 1.23 ms\nmax: 20.07 ms\nstddev: 8.24 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 35.26,
+            "range": "2.53 ms",
+            "unit": "ms",
+            "extra": "median: 35.26 ms\nmin: 33.64 ms\nmax: 42.4 ms\nstddev: 2.53 ms\nruns: 16"
           }
         ]
       }
