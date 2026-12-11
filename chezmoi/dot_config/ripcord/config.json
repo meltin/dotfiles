@@ -56,7 +56,7 @@
   "favorites" : [
     "extension:search-repositories/search",
     "command:clipboard-history",
-    "extension:cra/search-history",
+    "extension:arc/search-history",
     "extension:cleanshot/open-history",
     "extension:bookmarks/search"
   ],
@@ -91,6 +91,15 @@
     "command:search-files" : {
       "alias" : "file"
     },
+    "extension:arc/new-blank-window" : {
+      "alias" : "open"
+    },
+    "extension:arc/new-incognito-window" : {
+      "alias" : "private"
+    },
+    "extension:arc/new-window" : {
+      "alias" : "bz"
+    },
     "extension:bookmarks/add" : {
       "alias" : "add"
     },
@@ -105,15 +114,6 @@
     },
     "extension:color-picker/pick" : {
       "alias" : "pick"
-    },
-    "extension:cra/new-blank-window" : {
-      "alias" : "open"
-    },
-    "extension:cra/new-incognito-window" : {
-      "alias" : "private"
-    },
-    "extension:cra/new-window" : {
-      "alias" : "bz"
     },
     "extension:date-picker/pick" : {
       "alias" : "date"
