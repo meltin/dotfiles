@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796969178436,
+  "lastUpdate": 1796969778531,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -9916,6 +9916,65 @@ window.BENCHMARK_DATA = {
             "range": "2.28 ms",
             "unit": "ms",
             "extra": "median: 37.49 ms\nmin: 33.48 ms\nmax: 42.34 ms\nstddev: 2.28 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "d2663cc1e0f1f588736d73e65b18207ee3fe5e94",
+          "message": "chore(ripcord): Cra に当てていた別名とお気に入りを Arc に付け替える\n\n- 別名 bz、open、private を Arc の Open New Window、Open New Blank Window、Open New Incognito Window に移す\n- お気に入りの Search History を Cra のものから Arc のものに替える\n\nCo-Authored-By: Claude Fable 5.2 Medium <noreply@anthropic.com>",
+          "timestamp": "2026-12-11T15:15:28+09:00",
+          "tree_id": "4be970badb13f17e914b10fb59d59314fcef5271",
+          "url": "https://github.com/meltin/dotfiles/commit/d2663cc1e0f1f588736d73e65b18207ee3fe5e94"
+        },
+        "date": 1796969777371,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 40.74,
+            "range": "6.66 ms",
+            "unit": "ms",
+            "extra": "median: 40.74 ms\nmin: 37.69 ms\nmax: 67.24 ms\nstddev: 6.66 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 41.26,
+            "range": "6.68 ms",
+            "unit": "ms",
+            "extra": "median: 41.26 ms\nmin: 38.19 ms\nmax: 67.83 ms\nstddev: 6.68 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.07,
+            "range": "0.05 ms",
+            "unit": "ms",
+            "extra": "median: 1.07 ms\nmin: 0.97 ms\nmax: 1.17 ms\nstddev: 0.05 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 17.34,
+            "range": "7.17 ms",
+            "unit": "ms",
+            "extra": "median: 17.34 ms\nmin: 1.16 ms\nmax: 21.61 ms\nstddev: 7.17 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 37.09,
+            "range": "1.67 ms",
+            "unit": "ms",
+            "extra": "median: 37.09 ms\nmin: 34.66 ms\nmax: 40.78 ms\nstddev: 1.67 ms\nruns: 16"
           }
         ]
       }
