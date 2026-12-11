@@ -149,7 +149,7 @@
       "hotkey" : "cmd+m"
     },
     "window:next-display" : {
-      "hotkey" : "shift+shift"
+      "hotkey" : "rshift+rshift"
     },
     "window:right-half" : {
       "hotkey" : "shift+cmd+]"
