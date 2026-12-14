@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797232915585,
+  "lastUpdate": 1797253530720,
   "repoUrl": "https://github.com/meltin/dotfiles",
   "entries": {
     "Zsh Startup Time": [
@@ -10093,6 +10093,65 @@ window.BENCHMARK_DATA = {
             "range": "0.7 ms",
             "unit": "ms",
             "extra": "median: 34.95 ms\nmin: 33.74 ms\nmax: 36.43 ms\nstddev: 0.7 ms\nruns: 16"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "committer": {
+            "email": "83203852+meltin@users.noreply.github.com",
+            "name": "meltin",
+            "username": "meltin"
+          },
+          "distinct": true,
+          "id": "e50bcbd1b386dcb9884ebb1c27a159e769bfa795",
+          "message": "feat(floatype): Floatype の設定ファイルを chezmoi で管理する\n\n- ~/.config/floatype/config.toml を足す（日英混在入力オン、診断の記録オン、ライブ変換のあとの zenz の自動補正オフ）\n- 設定画面で変えたあとは chezmoi re-add で写し直す\n\nCo-Authored-By: Claude Fable 5.2 Medium <noreply@anthropic.com>",
+          "timestamp": "2026-12-14T22:00:46+09:00",
+          "tree_id": "1cbed366c1056af97fb2f984b618b8ede1a64d14",
+          "url": "https://github.com/meltin/dotfiles/commit/e50bcbd1b386dcb9884ebb1c27a159e769bfa795"
+        },
+        "date": 1797253529162,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first prompt lag",
+            "value": 39,
+            "range": "5.52 ms",
+            "unit": "ms",
+            "extra": "median: 39 ms\nmin: 37.94 ms\nmax: 61.44 ms\nstddev: 5.52 ms\nruns: 16"
+          },
+          {
+            "name": "first command lag",
+            "value": 39.47,
+            "range": "5.54 ms",
+            "unit": "ms",
+            "extra": "median: 39.47 ms\nmin: 38.4 ms\nmax: 61.99 ms\nstddev: 5.54 ms\nruns: 16"
+          },
+          {
+            "name": "command lag",
+            "value": 1.07,
+            "range": "0.02 ms",
+            "unit": "ms",
+            "extra": "median: 1.07 ms\nmin: 1.03 ms\nmax: 1.13 ms\nstddev: 0.02 ms\nruns: 16"
+          },
+          {
+            "name": "input lag",
+            "value": 10.16,
+            "range": "8.22 ms",
+            "unit": "ms",
+            "extra": "median: 10.16 ms\nmin: 1.37 ms\nmax: 20.2 ms\nstddev: 8.22 ms\nruns: 16"
+          },
+          {
+            "name": "exit time",
+            "value": 34,
+            "range": "2.2 ms",
+            "unit": "ms",
+            "extra": "median: 34 ms\nmin: 33.01 ms\nmax: 41.89 ms\nstddev: 2.2 ms\nruns: 16"
           }
         ]
       }
