@@ -16,6 +16,10 @@ let
     "watrix811/tap"
     "victorkildahl/tap"
     {
+      name = "stepn1k/capybar";
+      clone_target = "https://github.com/stepn1k/CapyBar";
+    }
+    {
       name = "yksr-melt/meltype";
       clone_target = "https://github.com/yksr-melt/Meltype.git";
     }
@@ -79,7 +83,7 @@ in
       "t3-code"
       "watrix811/tap/pieto-timer"
       "victorkildahl/tap/cra"
-      "dimble"
+      "stepn1k/capybar/capybar"
       "yksr-melt/meltype/meltype"
     ];
   };
