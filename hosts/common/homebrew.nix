@@ -85,6 +85,7 @@ in
       "victorkildahl/tap/cra"
       "stepn1k/capybar/capybar"
       "yksr-melt/meltype/meltype"
+      "lunar"
     ];
   };
 
