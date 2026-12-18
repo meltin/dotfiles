@@ -40,6 +40,7 @@ in
     bat
     chezmoi
     fd
+    ffmpeg
     ripgrep
     ni
     turbo
