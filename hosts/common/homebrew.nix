@@ -55,7 +55,6 @@ in
       "dimentium/autoraise/autoraiseapp"
       "azookey"
       "codex"
-      "cursor"
       "dbeaver-community"
       "docker-desktop"
       "figma"
