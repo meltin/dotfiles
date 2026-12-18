@@ -21,12 +21,13 @@ let
     }
     {
       name = "yksr-melt/meltype";
-      clone_target = "https://github.com/yksr-melt/Meltype.git";
+      clone_target = "https://github.com/meltype/Meltype.git";
     }
   ];
-  # Trusting a whole tap covers every formula and cask it provides.
+  # Trusting a whole tap covers every formula and cask it provides. A tap with a
+  # custom remote is matched only by its remote URL, not by its user/repo name.
   trustJson = builtins.toJSON {
-    trustedtaps = map (tap: if builtins.isString tap then tap else tap.name) taps;
+    trustedtaps = map (tap: if builtins.isString tap then tap else tap.clone_target) taps;
   };
 in
 {
