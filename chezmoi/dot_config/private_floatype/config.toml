@@ -1,3 +1,4 @@
 mixed_english = true
 diagnostic_log = true
 zenz_after_live_conversion = false
+chosen_words_next_to_same_words = true
