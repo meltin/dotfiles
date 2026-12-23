@@ -21,6 +21,9 @@
     "primaryAction" : "paste"
   },
   "extensionPreferences" : {
+    "brightness-control" : {
+      "display" : "builtin"
+    },
     "clean-keyboard" : {
       "duration" : "ask",
       "lock-function-keys" : "true",
